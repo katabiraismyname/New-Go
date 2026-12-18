@@ -1,6 +1,6 @@
-# PhoneBridge
+# New Go
 
-PhoneBridge is an early-stage project exploring a network built from participating phones. The idea is for each phone to act like a small relay, passing data to nearby phones so that information can travel beyond the range of one device, without using the internet or mobile network for the phone-to-phone links.
+New Go is an early-stage project exploring a network built from participating phones. The idea is for each phone to act like a small relay, passing data to nearby phones so that information can travel beyond the range of one device, without using the internet or mobile network for the phone-to-phone links.
 
 ## The vision
 
@@ -23,4 +23,4 @@ Test whether three phones can pass a simple message from A to C through B, witho
 
 ## Project status
 
-Concept and research stage. There is no working application in this repository yet. Mesh networking and phone-to-phone communication already exist; the project will investigate what improvements or new approach PhoneBridge can contribute.
+Concept and research stage. There is no working application in this repository yet. Mesh networking and phone-to-phone communication already exist; the project will investigate what improvements or new approach New Go can contribute.
